@@ -1,4 +1,3 @@
-# Wireframes
 We have some early wireframes in Miro [here](https://miro.com/app/board/uXjVOOsXVwM=/?share_link_id=814552168863).
 
 Here's a screenshot of what a _Courses_ page might look like.
