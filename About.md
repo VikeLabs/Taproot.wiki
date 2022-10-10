@@ -1,5 +1,8 @@
 Thoughts about what Taproot is meant to be. These will be refined and added to as we go.
 
+### Vision
+To build the world's most comprehensive and accessible repository of horticultural knowledge.
+
 ### Taproot is a handbook, not an encyclopedia
 The main focus is information about how to do things rather than about things. Since the site and its users have a goal in mind, certain design opportunities are opened up such as gamification and the creation of specialized tools to help users make decisions or achieve a goal.
 
