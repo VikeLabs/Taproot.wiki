@@ -1,4 +1,3 @@
-# About Taproot
 Thoughts about what Taproot is meant to be. These will be refined and added to as we go.
 
 ### Taproot is a handbook, not an encyclopedia
