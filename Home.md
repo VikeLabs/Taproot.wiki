@@ -1,5 +1,5 @@
 ### About Taproot
-- [about page](https://github.com/VikeLabs/Taproot/wiki/About) for more deets.
+- [About page]
 
 ### Design stuff
 - [High level design](https://github.com/VikeLabs/Taproot/wiki/High-level-design)
