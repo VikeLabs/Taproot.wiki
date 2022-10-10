@@ -1,7 +1,5 @@
-### Vision
-To build the world's most comprehensive and accessible repository of horticultural knowledge.   
-
-Check out our [about page](https://github.com/VikeLabs/Taproot/wiki/About) for more deets.
+### About Taproot
+- [about page](https://github.com/VikeLabs/Taproot/wiki/About) for more deets.
 
 ### Design stuff
 - [High level design](https://github.com/VikeLabs/Taproot/wiki/High-level-design)
