@@ -1,4 +1,3 @@
-# Getting set up
 Welcome to the project! This is a _very cursory_ list of things to help you get set up on Windows. I'm aiming to update it soon.
 In the meantime, [here's a tutorial](https://www.youtube.com/watch?v=ByuS1UjsqbU) that might be of use. The tutorial takes a while to follow but it's mostly fluff. It should actually be pretty fast to get everything working. 
 Note: make sure you have version 16 or higher of nodejs!
