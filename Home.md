@@ -5,7 +5,7 @@ To build the world's most comprehensive and accessible repository of horticultur
 Check out our [about page](https://github.com/VikeLabs/Taproot/wiki/About)
 
 ### Design stuff
-[High level design](https://github.com/VikeLabs/Taproot/wiki/High-level-design)
+- [High level design](https://github.com/VikeLabs/Taproot/wiki/High-level-design)
 
 ### Tech stuff
 - [Getting set up](https://github.com/VikeLabs/Taproot/wiki/Getting-set-up)
